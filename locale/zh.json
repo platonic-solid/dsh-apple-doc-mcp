@@ -1,0 +1,4 @@
+{
+  "bundle.name": "Apple 文档 MCP",
+  "bundle.description": "通过 apple-doc-mcp-server 无头检索 Apple 开发者文档（无需打开 Xcode 项目）。"
+}

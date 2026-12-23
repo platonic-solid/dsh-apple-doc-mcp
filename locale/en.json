@@ -1,0 +1,4 @@
+{
+  "bundle.name": "Apple Doc MCP",
+  "bundle.description": "Headless Apple Developer Documentation search via apple-doc-mcp-server (no Xcode window required)."
+}

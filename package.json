@@ -1,0 +1,25 @@
+{
+  "name": "@local/dsh-apple-doc-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Config-only DSH MCP bundle mounting apple-doc-mcp-server (1.9.6) for headless Apple Developer Documentation search (Core ML, MLX, Metal, Vision, Foundation Models, Swift).",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "apple-doc-mcp-server": "1.9.6"
+  }
+}

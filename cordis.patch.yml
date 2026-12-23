@@ -1,0 +1,13 @@
+- insert:
+    - id: apple-doc-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: apple_docs
+        transport: stdio
+        command: node
+        args:
+          - /Users/moustacher/Documents/deepseek-harness/default-workspace/plugins/dsh-apple-doc-mcp/node_modules/apple-doc-mcp-server/dist/index.js
+        cwd: /Users/moustacher/Documents/deepseek-harness/default-workspace/plugins/dsh-apple-doc-mcp
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 60000
+        failOnStartupError: true
